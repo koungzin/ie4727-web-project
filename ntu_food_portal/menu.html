@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NTU Food Portal — Menu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>Our Menu</h1>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="menu.html" class="active">Menu</a>
+    <a href="order.html">Place Order</a>
+    <a href="order_status.php">Order Status</a>
+    <a href="feedback.html">Feedback</a>
+  </nav>
+</header>
+
+<main class="container">
+  <p>Browse popular items. Prices are in SGD. Use the <a href="order.html">order form</a> to select items and quantities.</p>
+
+  <!-- Required table: demonstrates tabular menu listing -->
+  <table class="menu-table" aria-describedby="menu-caption">
+    <caption id="menu-caption">Signature Dishes</caption>
+    <thead>
+      <tr><th scope="col">Item</th><th scope="col">Category</th><th scope="col">Price (SGD)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Chicken Rice</td><td>Rice</td><td>4.50</td></tr>
+      <tr><td>Nasi Lemak</td><td>Rice</td><td>5.00</td></tr>
+      <tr><td>Laksa</td><td>Noodles</td><td>5.50</td></tr>
+      <tr><td>Vegetarian Bee Hoon</td><td>Vegetarian</td><td>4.00</td></tr>
+      <tr><td>Fruit Tea</td><td>Drink</td><td>2.50</td></tr>
+    </tbody>
+  </table>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> NTU Food Portal</p>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

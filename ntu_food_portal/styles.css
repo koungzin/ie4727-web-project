@@ -1,0 +1,35 @@
+/* External stylesheet: at least 4 styles */
+:root { --bg:#faf8f6; --ink:#2b2b2b; --brand:#7c3aed; --card:#ffffff; --muted:#f1eef8; }
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.site-header { background: var(--card); border-bottom: 1px solid #e9e6f2; padding: 1rem; position: sticky; top: 0; z-index: 10; }
+.site-header h1 { margin: 0 0 .5rem; }
+.nav a { margin-right: .75rem; padding: .25rem .5rem; border-radius: .5rem; }
+.nav a.active, .nav a:hover { background: var(--muted); text-decoration: none; }
+
+.container { max-width: 1000px; margin: 1.5rem auto; padding: 0 1rem; }
+.info-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+
+.card { background: var(--card); border: 1px solid #ece8f5; padding: 1rem; border-radius: 12px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+
+.menu-table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; }
+.menu-table th, .menu-table td { padding: .75rem 1rem; border-bottom: 1px solid #eee; text-align: left; }
+.menu-table thead { background: var(--muted); }
+
+fieldset { border: 1px solid #e3def0; border-radius: 12px; padding: 1rem; margin-bottom: 1rem; background: var(--card); }
+label { display: block; margin-top: .5rem; font-weight: 600; }
+input[type=text], input[type=email], input[type=tel], input[type=number], select, textarea {
+  width: 100%; padding: .6rem .7rem; border: 1px solid #ddd; border-radius: 10px; margin-top: .25rem;
+}
+textarea { min-height: 120px; }
+
+.item-row { display: grid; grid-template-columns: 24px 1fr 120px; gap: .5rem; align-items: center; margin-bottom: .5rem; }
+
+.btn { display: inline-block; padding: .6rem 1rem; background: var(--brand); color: #fff; border: none; border-radius: 10px; cursor: pointer; }
+.btn:hover { filter: brightness(.95); }
+
+.site-footer { text-align: center; color: #6b6480; padding: 2rem 1rem; }

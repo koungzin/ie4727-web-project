@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NTU Food Portal — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>NTU Food Portal</h1>
+  <nav class="nav">
+    <a href="index.html" class="active">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="order.html">Place Order</a>
+    <a href="order_status.php">Order Status</a>
+    <a href="feedback.html">Feedback</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section>
+    <h2>Welcome!</h2>
+    <p>Order from NTU canteens and partner caterers. Browse the <a href="menu.html">menu</a>, then <a href="order.html">place your order</a>. You'll receive an email acknowledgement and can check your order status anytime.</p>
+  </section>
+
+  <section class="info-cards">
+    <article class="card">
+      <h3>Fast Pickup</h3>
+      <p>Skip the queue with self pick-up at participating stalls.</p>
+    </article>
+    <article class="card">
+      <h3>Delivery</h3>
+      <p>Get your food delivered to selected NTU locations.</p>
+    </article>
+    <article class="card">
+      <h3>Secure</h3>
+      <p>Your order is processed on our server with proper validation.</p>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> NTU Food Portal</p>
+</footer>
+
+<script src="scripts.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

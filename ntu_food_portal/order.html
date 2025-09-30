@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NTU Food Portal — Place Order</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>Place Your Order</h1>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="order.html" class="active">Place Order</a>
+    <a href="order_status.php">Order Status</a>
+    <a href="feedback.html">Feedback</a>
+  </nav>
+</header>
+
+<main class="container">
+  <form id="orderForm" action="order_confirm.php" method="post" novalidate>
+    <fieldset>
+      <legend>Customer Details</legend>
+      <label for="name">Full Name*</label>
+      <input type="text" id="name" name="name" required minlength="3" maxlength="60">
+
+      <label for="email">Email*</label>
+      <input type="email" id="email" name="email" required maxlength="120">
+
+      <label for="phone">Phone*</label>
+      <input type="tel" id="phone" name="phone" required pattern="^[0-9]{8}$" placeholder="8 digits">
+
+      <label for="order_type">Order Type*</label>
+      <select id="order_type" name="order_type" required>
+        <option value="">-- Select --</option>
+        <option>Pickup</option>
+        <option>Delivery</option>
+      </select>
+
+      <label for="address">Delivery Address (if Delivery)</label>
+      <input type="text" id="address" name="address" maxlength="200" placeholder="Block, Level, Room">
+    </fieldset>
+
+    <fieldset>
+      <legend>Items</legend>
+      <p>Select items and enter quantity (0–10).</p>
+
+      <div class="item-row">
+        <input type="checkbox" id="item1" name="items[Chicken Rice][checked]">
+        <label for="item1">Chicken Rice — $4.50</label>
+        <input type="number" name="items[Chicken Rice][qty]" min="0" max="10" value="0">
+        <input type="hidden" name="items[Chicken Rice][price]" value="4.50">
+      </div>
+
+      <div class="item-row">
+        <input type="checkbox" id="item2" name="items[Nasi Lemak][checked]">
+        <label for="item2">Nasi Lemak — $5.00</label>
+        <input type="number" name="items[Nasi Lemak][qty]" min="0" max="10" value="0">
+        <input type="hidden" name="items[Nasi Lemak][price]" value="5.00">
+      </div>
+
+      <div class="item-row">
+        <input type="checkbox" id="item3" name="items[Laksa][checked]">
+        <label for="item3">Laksa — $5.50</label>
+        <input type="number" name="items[Laksa][qty]" min="0" max="10" value="0">
+        <input type="hidden" name="items[Laksa][price]" value="5.50">
+      </div>
+
+      <div class="item-row">
+        <input type="checkbox" id="item4" name="items[Vegetarian Bee Hoon][checked]">
+        <label for="item4">Vegetarian Bee Hoon — $4.00</label>
+        <input type="number" name="items[Vegetarian Bee Hoon][qty]" min="0" max="10" value="0">
+        <input type="hidden" name="items[Vegetarian Bee Hoon][price]" value="4.00">
+      </div>
+
+      <div class="item-row">
+        <input type="checkbox" id="item5" name="items[Fruit Tea][checked]">
+        <label for="item5">Fruit Tea — $2.50</label>
+        <input type="number" name="items[Fruit Tea][qty]" min="0" max="10" value="0">
+        <input type="hidden" name="items[Fruit Tea][price]" value="2.50">
+      </div>
+    </fieldset>
+
+    <button type="submit" class="btn">Submit Order</button>
+  </form>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> NTU Food Portal</p>
+</footer>
+<script src="scripts.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
